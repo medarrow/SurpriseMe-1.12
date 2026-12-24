@@ -94,6 +94,14 @@ function IsPartyLeader()
     return nil
 end
 
+function IsRaidLeader()
+    return IsPartyLeader()
+end
+
+function IsRaidOfficer()
+    return nil
+end
+
 function IsInMeetingStoneQueue()
     return env.meetingStoneQueue
 end

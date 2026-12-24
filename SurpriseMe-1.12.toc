@@ -1,8 +1,8 @@
 ## Interface: 11200
 ## Title: Surprise Me! 1.12
-## Notes: Automatically invites players who whisper keywords. Perfect for raid invites!
+## Notes: Automatically invites players who whisper keywords, or say them in guild chat, say or yell. Perfect for raid invites!
 ## Author: YourName
-## Version: 1.1
+## Version: 1.4
 ## SavedVariables: SurpriseMeDB
 
 SurpriseMe-1.12.lua
